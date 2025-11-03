@@ -1,0 +1,14 @@
+# virtual environment
+venv/
+
+#  Python
+__pycache__/
+*.pyc
+
+# ОС
+.DS_Store
+*.swo
+*.swp
+
+# IDE
+.vscode/

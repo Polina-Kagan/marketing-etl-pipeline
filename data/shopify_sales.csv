@@ -1,0 +1,13 @@
+order_id,created_at,total_price,customer_id,status,utm_source,utm_campaign
+S1001,2024-10-01 10:30:00,150.00,CUST123,completed,facebook,Summer_Sale_2024
+S1002,2024-10-01 11:45:00,75.50,CUST456,completed,facebook,Retargeting_Q4
+S1003,2024-10-01 14:20:00,200.00,CUST123,completed,google,Search_Q4
+S1004,2024-10-02 09:10:00,155.00,CUST789,completed,facebook,Summer_Sale_2024
+S1005,2024-10-02 10:15:00,80.00,CUST456,refunded,facebook,Retargeting_Q4
+S1006,2024-10-02 16:50:00,50.25,CUSTABC,completed,direct,
+S1007,2024-10-03 08:30:00,75.50,CUST123,completed,facebook,Retargeting_Q4
+S1008,2024-10-03 11:00:00,210.00,CUSTDEF,completed,google,Search_Q4
+S1009,2024-10-03 15:00:00,40.00,CUST789,completed,facebook,Summer_Sale_2024
+S1010,2024-10-04 10:30:00,152.00,CUST123,completed,facebook,Summer_Sale_2024
+S1011,2024-10-04 11:45:00,78.00,CUST456,completed,facebook,Retargeting_Q4
+S1012,2024-10-04 14:20:00,205.00,CUSTGHI,completed,google,Search_Q4

@@ -1,0 +1,13 @@
+date,campaign_name,ad_set_name,ad_name,spend,impressions,clicks,conversions
+2024-10-01,Summer_Sale_2024,Sale_Audience_1,Video_Ad_A,50.00,5000,100,5
+2024-10-01,Summer_Sale_2024,Sale_Audience_2,Image_Ad_B,30.50,3000,80,3
+2024-10-01,Retargeting_Q4,Past_Visitors_30d,Carousel_Ad_A,75.00,7000,150,10
+2024-10-02,Summer_Sale_2024,Sale_Audience_1,Video_Ad_A,55.00,5200,110,6
+2024-10-02,Retargeting_Q4,Past_Visitors_30d,Carousel_Ad_A,70.00,6800,145,9
+2024-10-02,Brand_Awareness,General_Audience,Video_Ad_B,100.00,20000,50,0
+2024-10-03,Summer_Sale_2024,Sale_Audience_2,Image_Ad_B,35.00,3500,90,4
+2024-10-03,Retargeting_Q4,Past_Visitors_30d,Carousel_Ad_A,80.00,7500,160,12
+2024-10-03,Brand_Awareness,General_Audience,Video_Ad_B,100.00,21000,55,1
+2024-10-04,Summer_Sale_2024,Sale_Audience_1,Video_Ad_A,52.00,5100,105,5
+2024-10-04,Retargeting_Q4,Past_Visitors_30d,Carousel_Ad_A,72.00,7100,152,10
+2024-10-04,Brand_Awareness,General_Audience,Video_Ad_B,100.00,20500,53,1

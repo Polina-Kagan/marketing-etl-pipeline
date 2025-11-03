@@ -1,6 +1,7 @@
 import pandas as pd
 import os
 from typing import Tuple, Optional, List
+from sqlalchemy import create_engine
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -8,6 +9,8 @@ DATA_DIR = os.path.join(BASE_DIR, 'data')
 
 FB_FILE_PATH = os.path.join(DATA_DIR, 'facebook_ads.csv')
 SHOPIFY_FILE_PATH = os.path.join(DATA_DIR, 'shopify_sales.csv')
+
+DB_PATH = os.path.join(BASE_DIR, 'marketing_data.db')
 
 # --- 1: EXTRACT ---
 
@@ -119,6 +122,32 @@ def transform(df_fb: pd.DataFrame, df_shopify: pd.DataFrame) -> Optional[pd.Data
     
     return df_final
 
+
+def load(df: pd.DataFrame, db_path: str, table_name: str):
+    
+    print("\n--- (L) LOAD: Start ---")
+    
+    try:
+        # (connection string)
+        engine = create_engine(f'sqlite:///{db_path}')
+        
+        #Final Magic!
+        df.to_sql(
+            table_name,             
+            con=engine,             
+            if_exists='replace',    
+            index=False            
+        )
+        
+        print(f"Data successfully loaded into '{table_name}' in  '{db_path}'")
+        print("--- (L) LOAD: Completed ---")
+        
+    except Exception as e:
+        print(f"[Error] failed to load data in SQLite: {e}")
+
+
+
+
 if __name__ == "__main__":
     print("ETL-pipeline is launched")
     
@@ -132,9 +161,7 @@ if __name__ == "__main__":
         
         if df_final is not None:
             print("\n--- (T) TRANSFORM: Completed Successfully ---")
-            
-            # 3. LOAD 
-            # load(df_final)
+            load(df_final, DB_PATH, table_name="marketing_performance")
             
         else:
             print("\n--- (T) TRANSFORM: Step failed. Pipeline stopped ---")

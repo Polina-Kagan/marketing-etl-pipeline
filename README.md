@@ -76,7 +76,7 @@ venv: For managing and isolating project dependencies.
 
 Clone the repository:
 
-git clone [https://github.com/!!!!!!!!!!/marketing_etl_project.git](https://github.com/!!!!!!!!!/marketing_etl_project.git)
+git clone [https://github.com/Polina-Kagan/marketing-etl-pipeline.git](https://github.com/Polina-Kagan/marketing-etl-pipeline.git)
 cd marketing_etl_project
 
 
